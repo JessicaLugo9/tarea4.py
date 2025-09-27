@@ -1,0 +1,42 @@
+def fun_exponencial (x) :
+return math. exp (x) -2
+a = int ( inpunt (" Ingresa el límite inferior (a) del intervalo : "))
+b = int ( inpunt ( " Ingresa el límite superior (b) del intervalo :"))
+if ( func_exponencial (a) * func_exponencial (b)) < 0:
+max_iteraciones = int ( input ( " Ingresa el número maximo de iteraciones a realizar: "))
+tolerancia = float ( input ( Ingresa la tolerancia : ") )
+for i in range (max_iteraciones ) :
+c = ( a + b)/2
+if func_exponencial (a) * func_exponencial (c) < 0 :
+b = c
+elif func_exponecial(c) * func_exponencial (b) <0 :
+a = c
+else:
+break
+if c == 0 or c == a:
+continue 
+er = ((c - a) / c ) * 100
+if er < 0:
+er = er * -1
+if er < tolerancia :
+break
+print( f" la raiz aproximada es (c) y se obtuvo con ( i+ 1) iteraciones" )
+else :
+print ("EL intervalo", a, b, " no tiene un cambio de signo no hay raiz ")
+import math 
+def funcion _original (x):
+return math.exp(X) -2
+def primera_derivada (x) :
+return math. exp (x):
+x0 = int (input (" ingresa valor inicial de x0: "))
+max_iteraciones = int ( input( Ingresa el número maximo de iteraciones  a realizar: "))
+tolerancia = float( input (" Ingresa la tolerancia :" ))
+for i in  range (max_iteraciones):
+xn = x0 - (funcion_original(x0)/ primera_derivada (x0))
+er = (( xn - xo ) / xn)* 100
+if er < 0 :
+er = er - 1
+if er < tolerncia:
+break
+x0 = xn
+print ( f " la raíz proximada es xn = (xn) y se obtuvo con (i+1) iteraciones")
